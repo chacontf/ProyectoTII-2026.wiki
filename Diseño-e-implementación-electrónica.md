@@ -1,6 +1,6 @@
 # Diseño e implementación electrónica
 
-Los archivos del proyecto de KiCad (`.kicad_pro`, `.kicad_sch`, `.kicad_pcb`) están en la carpeta [`hardware/`](../tree/main/hardware) del repositorio.
+Los archivos del proyecto de KiCad (`.kicad_pro`, `.kicad_sch`, `.kicad_pcb`) están en la carpeta [`hardware/`](https://github.com/chacontf/ProyectoTII-2026/tree/main/hardware) del repositorio.
 
 ## Cálculos de diseño
 
@@ -43,14 +43,6 @@ El circuito tiene seis bloques:
 | 5. Indicadores | D2 = LED verde, D3 = LED rojo, R5 = R6 = 330 Ω | Muestran si el motor está encendido o apagado |
 | 6. Alimentación | J5 = conector 1×3 (5V, BAT+, GND), R7 = R8 = 100 kΩ | Recibe 5 V del MT3608 y mide la batería |
 
-[Descargar el esquemático en PDF](../blob/main/hardware/imagenes/Esquematico.pdf)
-
-![Esquemático del wearable háptico](hardware/Imagenes/Esquematico.png)
-*Esquemático completo: alimentación (J5, divisor de batería), ESP32, indicadores LED, etapa de potencia del motor, sensor HC-SR04 y divisor del ECHO.*
-## Lista de componentes
-
-
-
 ### Asignación de pines del ESP32
 
 | Pin | GPIO | Conectado a | Función |
@@ -65,9 +57,12 @@ El circuito tiene seis bloques:
 | D22 | GPIO22 | R6 → LED rojo | Motor apagado |
 | D34 | GPIO34 (ADC1) | Divisor R7/R8 | Voltaje de la batería |
 
-<!-- Agregar aquí el esquemático: en KiCad (editor de esquemático) → Archivo → Trazar → PDF. Para el PNG: Archivo → Exportar → Imagen PNG, o una captura. Ejemplo:
-![Esquemático del wearable háptico](../raw/main/hardware/esquematico.png)
-*Esquemático completo: microcontrolador, sensor, divisor del ECHO, etapa de potencia, LEDs y alimentación.* -->
+### Diagrama esquemático (KiCad)
+
+[Descargar el esquemático en PDF](https://github.com/chacontf/ProyectoTII-2026/blob/main/hardware/Imagenes/Esquematico.pdf)
+
+![Esquemático del wearable háptico](https://github.com/chacontf/ProyectoTII-2026/raw/main/hardware/Imagenes/Esquematico.png)
+*Esquemático completo: alimentación (J5, divisor de batería), ESP32, indicadores LED, etapa de potencia del motor, sensor HC-SR04 y divisor del ECHO.*
 
 ## Diseño de la PCB (layout)
 
@@ -85,28 +80,24 @@ La PCB mide 99 × 58 mm y tiene **todas las pistas en una sola cara** (capa infe
 
 **Fabricación:** se exportaron los Gerbers de B.Cu y Edge.Cuts y el archivo de taladrado (Excellon) desde KiCad. Los agujeros son de 0,8 mm (resistencias, diodos, transistor y condensador), 0,9 mm (LEDs), 1,0 mm (headers y zócalos) y 3,2 mm (montaje).
 
-<!-- Agregar aquí:
-1. Imagen del ruteo: en el editor de PCB, captura de pantalla o Archivo → Exportar → PNG.
-2. Imagen 3D: Ver → Visor 3D → Archivo → Exportar imagen actual como PNG.
-3. Fotos de la PCB fabricada, con componentes soldados, y con sensor, motor y batería conectados.
-Cada imagen con una línea de descripción debajo, en cursiva. -->
-
 ### Imágenes de la PCB
 
-![Ruteo de la PCB](../raw/main/hardware/imagenes/PCB.png)
+![Ruteo de la PCB](https://github.com/chacontf/ProyectoTII-2026/raw/main/hardware/Imagenes/PCB.png)
 *Ruteo de la PCB de una sola cara: todas las pistas en la capa inferior (B.Cu), sin vías.*
 
-![Vista 3D de la PCB](hardware/Imagenes/PCB 3D.png)
+![Vista 3D de la PCB](https://github.com/chacontf/ProyectoTII-2026/raw/main/hardware/Imagenes/PCB%203D.png)
 *Vista 3D generada en KiCad con los componentes montados.*
 
-![PCB fabricada](../raw/main/hardware/imagenes/PCB fabricada.jpeg)
-*PCB fabricada, vista por el lado del cobre, antes de soldar.*
+![PCB fabricada](https://github.com/chacontf/ProyectoTII-2026/raw/main/hardware/Imagenes/PCB%20fabricada.jpeg)
+*PCB fabricada, antes de soldar los componentes.*
 
-![PCB con componentes soldados](../raw/main/hardware/imagenes/PCB soldada.png)
+![PCB con componentes soldados](https://github.com/chacontf/ProyectoTII-2026/raw/main/hardware/Imagenes/PCB%20soldada.png)
 *PCB con todos los componentes de inserción soldados y el ESP32 en sus zócalos.*
 
-![PCB con sensor, motor y batería conectados](../raw/main/hardware/imagenes/PCB con gafas.jpeg)
-*Sistema completo: PCB con el sensor HC-SR04, el motor de vibración y la batería conectados.*
+![PCB montada en las gafas](https://github.com/chacontf/ProyectoTII-2026/raw/main/hardware/Imagenes/PCB%20con%20gafas.jpeg)
+*Prototipo montado en las gafas, con el sensor, el motor y la batería conectados.*
+
+## Lista de componentes
 
 | Cant. | Componente | Referencia |
 | --- | --- | --- |
