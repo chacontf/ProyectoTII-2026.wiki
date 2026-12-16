@@ -1,6 +1,6 @@
 # Diseño e implementación del software
 
-El firmware está escrito en **MicroPython** y corre en el ESP32 como `main.py`. Está en [`firmware/main.py`](../blob/main/firmware/main.py) y las pruebas unitarias en [`firmware/pruebas/`](../tree/main/firmware/pruebas).
+El firmware está escrito en **MicroPython** y corre en el ESP32 como `main.py`. Está en [`firmware/main.py`](https://github.com/chacontf/ProyectoTII-2026/blob/main/firmware/main.py) y las pruebas unitarias en [`firmware/pruebas/`](https://github.com/chacontf/ProyectoTII-2026/tree/main/firmware/pruebas).
 
 ## Diagrama de flujo del programa principal
 
