@@ -31,3 +31,7 @@ Esta página resume lo que pasó durante la integración y el ensamble: los prob
 - La propuesta planteaba pulsos más rápidos según la distancia; el firmware actual solo varía la intensidad.
 
 <!-- Agregar fotos o videos del proceso (soldadura, calibración del MT3608, pruebas en protoboard, la PCB funcionando), cada uno con una línea de descripción. -->
+
+## Drive con videos e imagenes del proyecto:
+
+https://drive.google.com/drive/folders/1PAWTKHCZwBfAuEPPM1B_ztStIEuMo2Ee?usp=drive_link
