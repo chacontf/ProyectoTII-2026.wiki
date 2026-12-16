@@ -19,3 +19,8 @@ El sistema usa un **ESP32** como controlador, un sensor ultrasónico **HC-SR04**
 ## Palabras clave
 
 ESP32 · HC-SR04 · ultrasonido · retroalimentación háptica · PWM · wearable · tecnología asistiva · discapacidad visual · MicroPython · KiCad · Bluetooth BLE · ODS 10 · ODS 11
+## Video del proyecto
+
+[![Video del wearable háptico funcionando](https://img.youtube.com/vi/G4mEtKo_FtU/0.jpg)](https://youtube.com/shorts/G4mEtKo_FtU)
+
+*Haz clic en la imagen para ver el video en YouTube. Se muestra el funcionamiento del wearable: la vibración aumenta a medida que el obstáculo se acerca.*
