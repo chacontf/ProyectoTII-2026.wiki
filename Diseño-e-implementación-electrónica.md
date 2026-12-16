@@ -45,7 +45,7 @@ El circuito tiene seis bloques:
 
 [Descargar el esquemático en PDF](../blob/main/hardware/imagenes/Esquematico.pdf)
 
-![Esquemático del wearable háptico](../raw/main/hardware/imagenes/Esquematico.png)
+![Esquemático del wearable háptico](hardware/Imagenes/Esquematico.png)
 *Esquemático completo: alimentación (J5, divisor de batería), ESP32, indicadores LED, etapa de potencia del motor, sensor HC-SR04 y divisor del ECHO.*
 ## Lista de componentes
 
@@ -96,7 +96,7 @@ Cada imagen con una línea de descripción debajo, en cursiva. -->
 ![Ruteo de la PCB](../raw/main/hardware/imagenes/PCB.png)
 *Ruteo de la PCB de una sola cara: todas las pistas en la capa inferior (B.Cu), sin vías.*
 
-![Vista 3D de la PCB](../raw/main/hardware/imagenes/PCB 3D.png)
+![Vista 3D de la PCB](hardware/Imagenes/PCB 3D.png)
 *Vista 3D generada en KiCad con los componentes montados.*
 
 ![PCB fabricada](../raw/main/hardware/imagenes/PCB fabricada.jpeg)
